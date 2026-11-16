@@ -1,0 +1,37 @@
+
+# Unity generated folders (all Unity projects)
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# Unity build cache
+**/[Bb]uild/
+**/[Bb]uilds/
+**/ExportedObj/
+
+# IDE
+**/.vs/
+**/.idea/
+**/.gradle/
+
+# Visual Studio generated files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.tmp
+*.bak
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.vsconfig
+
+# OS
+.DS_Store
+Thumbs.db
