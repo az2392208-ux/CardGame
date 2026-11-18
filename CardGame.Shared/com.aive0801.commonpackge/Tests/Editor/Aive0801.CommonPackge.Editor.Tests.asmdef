@@ -1,0 +1,14 @@
+{
+    "name": "Aive0801.CommonPackge.Editor.Tests",
+    "references": [
+        "Aive0801.CommonPackge.Editor",
+        "Aive0801.CommonPackge"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

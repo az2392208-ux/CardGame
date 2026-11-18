@@ -1,0 +1,11 @@
+{
+    "name": "Aive0801.CommonPackge.Tests",
+    "references": [
+        "Aive0801.CommonPackge"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

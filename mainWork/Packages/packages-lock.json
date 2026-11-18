@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "com.aive0801.commonpackge": {
+      "version": "file:E:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.test-framework": "1.6.0"
+      }
+    },
     "com.unity.burst": {
       "version": "2.0.0",
       "depth": 2,

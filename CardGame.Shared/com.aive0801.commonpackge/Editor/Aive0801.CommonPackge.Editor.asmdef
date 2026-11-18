@@ -1,0 +1,10 @@
+{
+    "name": "Aive0801.CommonPackge.Editor",
+    "references": [
+      "Aive0801.CommonPackge"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
