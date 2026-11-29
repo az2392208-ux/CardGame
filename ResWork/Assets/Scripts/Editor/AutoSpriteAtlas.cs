@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.U2D;
 using UnityEngine;
+using UnityEngine.U2D;
 
 public class AutoSpriteAtlas : AssetPostprocessor
 {
@@ -88,12 +89,15 @@ public class AutoSpriteAtlas : AssetPostprocessor
             EnsureFolder(AtlasRoot);
 
             var leafFolders = GetLeafFolders(SourceRoot);
+            var generatedAtlasPaths = new List<string>();
 
             var expectedAtlases = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
             foreach (string folder in leafFolders)
             {
-                if (!ContainsSprite(folder))
+                var sprites = GetSpritesInFolder(folder);
+
+                if (sprites.Count == 0)
                     continue;
 
                 string atlasPath = GetAtlasPath(folder);
@@ -104,10 +108,12 @@ public class AutoSpriteAtlas : AssetPostprocessor
                     continue;
                 }
 
-                CreateAtlas(folder, atlasPath);
+                CreateOrUpdateAtlas(folder, atlasPath, sprites);
+                generatedAtlasPaths.Add(atlasPath);
             }
 
             CheckUnusedAtlases(expectedAtlases);
+            PackGeneratedAtlases(generatedAtlasPaths);
 
             AssetDatabase.SaveAssets();
         }
@@ -138,10 +144,26 @@ public class AutoSpriteAtlas : AssetPostprocessor
         }
     }
 
-    // 判断目录中是否存在 Sprite
-    private static bool ContainsSprite(string folder)
+    // 获取目录中所有 Sprite，用于判空和日志统计
+    private static List<Sprite> GetSpritesInFolder(string folder)
     {
-        return AssetDatabase.FindAssets("t:Sprite", new[] { folder }).Length > 0;
+        var spriteGuids = AssetDatabase.FindAssets("t:Sprite", new[] { folder });
+        var sprites = new List<Sprite>(spriteGuids.Length);
+        var added = new HashSet<string>(StringComparer.Ordinal);
+
+        foreach (string guid in spriteGuids)
+        {
+            string assetPath = AssetDatabase.GUIDToAssetPath(guid);
+
+            foreach (var sprite in AssetDatabase.LoadAllAssetsAtPath(assetPath).OfType<Sprite>())
+            {
+                string spriteKey = $"{assetPath}:{sprite.name}";
+                if (added.Add(spriteKey))
+                    sprites.Add(sprite);
+            }
+        }
+
+        return sprites;
     }
 
     // 根据相对目录生成图集路径
@@ -157,27 +179,22 @@ public class AutoSpriteAtlas : AssetPostprocessor
         return $"{AtlasRoot}/{atlasName}.spriteatlasv2";
     }
 
-    private static void CreateAtlas(
+    private static void CreateOrUpdateAtlas(
         string folder,
-        string atlasPath)
+        string atlasPath,
+        List<Sprite> sprites)
     {
-        // 已有图集不重复创建，不覆盖已有配置
-        if (File.Exists(atlasPath))
+        if (sprites == null || sprites.Count == 0)
             return;
 
         var folderAsset = AssetDatabase.LoadAssetAtPath<DefaultAsset>(folder);
-
         if (folderAsset == null)
             return;
 
-        // 创建 Sprite Atlas V2
         var atlas = new SpriteAtlasAsset();
 
-        // 直接关联整个文件夹
-        atlas.Add(new UnityEngine.Object[]
-        {
-            folderAsset
-        });
+        // 直接关联整个文件夹，让 Inspector 里能直接看到来源目录
+        atlas.Add(new UnityEngine.Object[] { folderAsset });
 
         SpriteAtlasAsset.Save(atlas, atlasPath);
 
@@ -185,7 +202,7 @@ public class AutoSpriteAtlas : AssetPostprocessor
 
         ConfigureAtlas(atlasPath);
 
-        Debug.Log($"[AutoAtlas] 创建图集: {atlasPath}");
+        Debug.Log($"[AutoAtlas] 已更新图集: {atlasPath}，来源目录: {folder}，Sprite 数量: {sprites.Count}");
     }
 
     #endregion
@@ -222,6 +239,25 @@ public class AutoSpriteAtlas : AssetPostprocessor
         importer.textureSettings = texture;
 
         importer.SaveAndReimport();
+    }
+
+    private static void PackGeneratedAtlases(List<string> atlasPaths)
+    {
+        if (atlasPaths == null || atlasPaths.Count == 0)
+            return;
+
+        var atlases = atlasPaths
+            .Select(AssetDatabase.LoadAssetAtPath<SpriteAtlas>)
+            .Where(atlas => atlas != null)
+            .ToArray();
+
+        if (atlases.Length == 0)
+            return;
+
+        SpriteAtlasUtility.PackAtlases(atlases, EditorUserBuildSettings.activeBuildTarget, false);
+        AssetDatabase.Refresh();
+
+        Debug.Log($"[AutoAtlas] 已打包图集预览，图集数量: {atlases.Length}");
     }
 
     #endregion
