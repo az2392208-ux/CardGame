@@ -1,7 +1,8 @@
 {
   "dependencies": {
-    "com.aive0801.commonpackge": "file:E:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
+    "com.aive0801.commonpackge": "file:D:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
     "com.tuyoogame.yooasset": "3.0.7",
+    "com.unity.2d.sprite": "1.0.0",
     "com.unity.collab-proxy": "2.14.0",
     "com.unity.ide.rider": "3.1.0",
     "com.unity.ide.visualstudio": "2.0.28",

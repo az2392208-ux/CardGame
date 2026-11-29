@@ -12,10 +12,10 @@ public class AutoSpriteAtlas : AssetPostprocessor
     #region 配置
 
     // 原始图片根目录
-    private const string SourceRoot = "Assets/GameAssets/Textures";
+    private const string SourceRoot = "Assets/Art/Textures";
 
     // 图集输出目录
-    private const string AtlasRoot = "Assets/GameAssets/Atlas";
+    private const string AtlasRoot = "Assets/Art/Textures/Atlas";
 
     // 图集名称前缀
     private const string AtlasPrefix = "Atlas_";
