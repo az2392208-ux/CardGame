@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.aive0801.commonpackge": {
-      "version": "file:E:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
+      "version": "file:D:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
       "depth": 0,
       "source": "local",
       "dependencies": {
