@@ -18,7 +18,8 @@ namespace YooAsset.Editor
         public static string GetDefaultBuildOutputRoot()
         {
             string projectPath = EditorPathUtility.GetProjectPath();
-            return $"{projectPath}/Bundles";
+            string outputRoot = Path.GetFullPath(Path.Combine(projectPath, "../资源包路径"));
+            return outputRoot.Replace('\\', '/').TrimEnd('/');
         }
 
         /// <summary>

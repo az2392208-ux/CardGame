@@ -1,11 +1,22 @@
 {
   "dependencies": {
     "com.aive0801.commonpackge": {
-      "version": "file:D:/UnityWork/CardGame/CardGame.Shared/com.aive0801.commonpackge",
+      "version": "file:../../CardGame.Shared/com.aive0801.commonpackge",
       "depth": 0,
       "source": "local",
       "dependencies": {
         "com.unity.test-framework": "1.6.0"
+      }
+    },
+    "com.tuyoogame.yooasset": {
+      "version": "file:com.tuyoogame.yooasset",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+        "com.unity.scriptablebuildpipeline": "1.21.25"
       }
     },
     "com.unity.burst": {
@@ -132,6 +143,16 @@
       "dependencies": {
         "com.unity.render-pipelines.core": "17.6.0"
       }
+    },
+    "com.unity.scriptablebuildpipeline": {
+      "version": "3.0.3",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.4.5",
+        "com.unity.modules.assetbundle": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
     },
     "com.unity.searcher": {
       "version": "4.9.5",

@@ -1,0 +1,76 @@
+{
+    "Summary": {
+        "YooVersion": "3.0.7",
+        "UnityVersion": "6000.6.9f1",
+        "BuildDate": "2026/12/2 0:06:52",
+        "BuildSeconds": 1,
+        "BuildTarget": 19,
+        "BuildPipeline": "ScriptableBuildPipeline",
+        "BuildBundleType": 2,
+        "BuildPackageName": "Textures",
+        "BuildPackageVersion": "2026-12-02-6",
+        "BuildPackageNote": "2026/12/2 0:06:50",
+        "UniqueBundleName": true,
+        "EnableAddressable": true,
+        "SupportExtensionless": true,
+        "LocationToLower": false,
+        "IncludeAssetGuid": false,
+        "AutoCollectShaders": false,
+        "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
+        "ClearBuildCacheFiles": true,
+        "UseAssetDependencyDB": false,
+        "EnableSharePackRule": true,
+        "SingleReferencedPackAlone": true,
+        "EncryptionServicesClassName": "YooAsset.Editor.EncryptionNone",
+        "ManifestProcessServicesClassName": "YooAsset.Editor.ManifestEncryptorNone",
+        "ManifestRestoreServicesClassName": "YooAsset.Editor.ManifestDecryptorNone",
+        "FileNameStyle": 0,
+        "CompressOption": 2,
+        "DisableWriteTypeTree": false,
+        "IgnoreTypeTreeChanges": false,
+        "ReplaceAssetPathWithAddress": false,
+        "WriteLinkXML": true,
+        "CacheServerHost": "",
+        "CacheServerPort": 0,
+        "BuiltinShadersBundleName": "textures_unityshaders.bundle",
+        "MonoScriptsBundleName": "",
+        "AssetFileTotalCount": 1,
+        "MainAssetTotalCount": 1,
+        "AllBundleTotalCount": 1,
+        "AllBundleTotalSize": 42428,
+        "EncryptedBundleTotalCount": 0,
+        "EncryptedBundleTotalSize": 0
+    },
+    "AssetInfos": [
+        {
+            "Address": "Atlas_Btns_old",
+            "AssetPath": "Assets/Art/Textures/Atlas/Atlas_Btns_old.spriteatlasv2",
+            "AssetGuid": "b82dd96d894ccd54e8a2444d2aa63cea",
+            "AssetTags": [],
+            "MainBundleName": "textures_assets_art_textures_atlas_atlas_btns_old.bundle",
+            "MainBundleSize": 42428,
+            "DependAssets": [],
+            "DependBundles": []
+        }
+    ],
+    "BundleInfos": [
+        {
+            "BundleName": "textures_assets_art_textures_atlas_atlas_btns_old.bundle",
+            "FileName": "38ae1fb8b2c6e584ca798e2cc1f19808.bundle",
+            "FileHash": "38ae1fb8b2c6e584ca798e2cc1f19808",
+            "FileCrc": 44156097,
+            "FileSize": 42428,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Art/Textures/Atlas/Atlas_Btns_old.spriteatlasv2",
+                    "AssetGUID": "b82dd96d894ccd54e8a2444d2aa63cea"
+                }
+            ]
+        }
+    ],
+    "IndependentAssets": []
+}

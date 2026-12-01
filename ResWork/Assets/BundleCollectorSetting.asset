@@ -17,12 +17,12 @@ MonoBehaviour:
   UniqueBundleName: 1
   Packages:
   - PackageName: Textures
-    PackageDesc: "\u56FE\u7247\u8D44\u6E90"
+    PackageDesc: "\u56FE\u96C6\u8D44\u6E90"
     EnableAddressable: 1
     SupportExtensionless: 1
     LocationToLower: 0
     IncludeAssetGUID: 0
-    AutoCollectShaders: 1
+    AutoCollectShaders: 0
     IgnoreRuleName: NormalIgnoreRule
     Groups:
     - GroupName: Default Group
@@ -30,11 +30,11 @@ MonoBehaviour:
       AssetTags: 
       ActiveRuleName: EnableGroup
       Collectors:
-      - CollectPath: Assets/Art/Textrue/Btns_old
-        CollectorGUID: 331e05dbc3262784daa194069ee860ee
+      - CollectPath: Assets/Art/Textures/Atlas
+        CollectorGUID: 7c25dbeea697dff41a5d4021c683b114
         CollectorType: 0
         AddressRuleName: AddressByFileName
-        PackRuleName: PackDirectory
+        PackRuleName: PackSeparately
         FilterRuleName: CollectAll
         AssetTags: 
         UserData: 

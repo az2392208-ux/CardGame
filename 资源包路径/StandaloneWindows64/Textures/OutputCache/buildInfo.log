@@ -1,0 +1,34 @@
+﻿2026-12-02 00:06:50.434 [INFO] Building package 'Textures' with pipeline 'ScriptableBuildPipeline'.
+2026-12-02 00:06:50.434 [INFO] --------------------------------------------->TaskPrepare<--------------------------------------------
+2026-12-02 00:06:50.437 [INFO] Delete package root directory: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures'.
+2026-12-02 00:06:50.437 [INFO] Create pipeline output directory: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/OutputCache'.
+2026-12-02 00:06:50.437 [INFO] TaskPrepare completed in 0 seconds.
+2026-12-02 00:06:50.437 [INFO] --------------------------------------------->TaskGetBuildMap<--------------------------------------------
+2026-12-02 00:06:50.633 [INFO] TaskGetBuildMap completed in 0 seconds.
+2026-12-02 00:06:50.635 [INFO] --------------------------------------------->TaskBuilding<--------------------------------------------
+2026-12-02 00:06:52.106 [INFO] UnityEngine build succeeded.
+2026-12-02 00:06:52.106 [INFO] TaskBuilding completed in 1 seconds.
+2026-12-02 00:06:52.106 [INFO] --------------------------------------------->TaskVerifyBuildResult<--------------------------------------------
+2026-12-02 00:06:52.106 [INFO] Build results verified successfully.
+2026-12-02 00:06:52.106 [INFO] TaskVerifyBuildResult completed in 0 seconds.
+2026-12-02 00:06:52.106 [INFO] --------------------------------------------->TaskEncryption<--------------------------------------------
+2026-12-02 00:06:52.106 [INFO] TaskEncryption completed in 0 seconds.
+2026-12-02 00:06:52.106 [INFO] --------------------------------------------->TaskUpdateBundleInfo<--------------------------------------------
+2026-12-02 00:06:52.112 [INFO] TaskUpdateBundleInfo completed in 0 seconds.
+2026-12-02 00:06:52.112 [INFO] --------------------------------------------->TaskCreateManifest<--------------------------------------------
+2026-12-02 00:06:52.132 [INFO] Create package manifest file: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/2026-12-02-6/Textures_2026-12-02-6.bytes'.
+2026-12-02 00:06:52.132 [INFO] Create package manifest hash file: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/2026-12-02-6/Textures_2026-12-02-6.hash'.
+2026-12-02 00:06:52.136 [INFO] Create package manifest version file: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/2026-12-02-6/Textures.version'.
+2026-12-02 00:06:52.136 [INFO] TaskCreateManifest completed in 0 seconds.
+2026-12-02 00:06:52.136 [INFO] --------------------------------------------->TaskCreateReport<--------------------------------------------
+2026-12-02 00:06:52.137 [INFO] Create build report file: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/2026-12-02-6/Textures_2026-12-02-6.report'.
+2026-12-02 00:06:52.137 [INFO] TaskCreateReport completed in 0 seconds.
+2026-12-02 00:06:52.137 [INFO] --------------------------------------------->TaskCreatePackage<--------------------------------------------
+2026-12-02 00:06:52.137 [INFO] Start making patch package: 'D:/UnityWork/CardGame/资源包路径/StandaloneWindows64/Textures/2026-12-02-6'.
+2026-12-02 00:06:52.137 [INFO] TaskCreatePackage completed in 0 seconds.
+2026-12-02 00:06:52.137 [INFO] --------------------------------------------->TaskCopyBundledFiles<--------------------------------------------
+2026-12-02 00:06:52.137 [INFO] TaskCopyBundledFiles completed in 0 seconds.
+2026-12-02 00:06:52.137 [INFO] --------------------------------------------->TaskCreateCatalog<--------------------------------------------
+2026-12-02 00:06:52.137 [INFO] TaskCreateCatalog completed in 0 seconds.
+2026-12-02 00:06:52.137 [INFO] Total build process time: 1 seconds.
+2026-12-02 00:06:52.139 [INFO] Resource pipeline build succeeded.
