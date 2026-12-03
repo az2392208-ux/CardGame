@@ -21,7 +21,7 @@ namespace YooAsset.Editor
             {
                 var buildParameters = new EditorSimulateBuildParameters();
                 buildParameters.BuildOutputRoot = BundleBuilderHelper.GetDefaultBuildOutputRoot();
-                buildParameters.BundledFileRoot = BundleBuilderHelper.GetStreamingAssetsRoot();
+                buildParameters.BundledFileRoot = BundleBuilderHelper.GetOfflinePackageRoot();
                 buildParameters.BuildPipeline = EBuildPipeline.EditorSimulateBuildPipeline.ToString();
                 buildParameters.BuildBundleType = buildParam.BuildBundleType;
                 buildParameters.BuildTarget = EditorUserBuildSettings.activeBuildTarget;

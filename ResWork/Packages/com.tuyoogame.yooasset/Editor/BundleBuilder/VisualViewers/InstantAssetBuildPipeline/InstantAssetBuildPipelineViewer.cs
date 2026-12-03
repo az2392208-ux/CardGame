@@ -151,7 +151,7 @@ namespace YooAsset.Editor
 
             InstantAssetBuildParameters buildParameters = new InstantAssetBuildParameters();
             buildParameters.BuildOutputRoot = BundleBuilderHelper.GetDefaultBuildOutputRoot();
-            buildParameters.BundledFileRoot = BundleBuilderHelper.GetStreamingAssetsRoot();
+            buildParameters.BundledFileRoot = BundleBuilderHelper.GetOfflinePackageRoot();
             buildParameters.BuildPipeline = PipelineName;
             buildParameters.BuildBundleType = (int)EBundleType.InstantBundle;
             buildParameters.BuildTarget = BuildTarget;

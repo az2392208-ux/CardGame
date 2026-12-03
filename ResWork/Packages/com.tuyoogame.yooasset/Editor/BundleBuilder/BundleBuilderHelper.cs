@@ -18,7 +18,17 @@ namespace YooAsset.Editor
         public static string GetDefaultBuildOutputRoot()
         {
             string projectPath = EditorPathUtility.GetProjectPath();
-            string outputRoot = Path.GetFullPath(Path.Combine(projectPath, "../资源包路径"));
+            string outputRoot = Path.GetFullPath(Path.Combine(projectPath, "../资源包路径/补丁包"));
+            return outputRoot.Replace('\\', '/').TrimEnd('/');
+        }
+
+        /// <summary>
+        /// 获取离线首包根目录。实际文件写在该目录下的包裹名子目录中。
+        /// </summary>
+        public static string GetOfflinePackageRoot()
+        {
+            string projectPath = EditorPathUtility.GetProjectPath();
+            string outputRoot = Path.GetFullPath(Path.Combine(projectPath, "../资源包路径/离线包"));
             return outputRoot.Replace('\\', '/').TrimEnd('/');
         }
 

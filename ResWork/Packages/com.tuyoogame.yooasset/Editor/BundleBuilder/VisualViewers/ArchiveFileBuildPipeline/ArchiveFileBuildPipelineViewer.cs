@@ -142,7 +142,7 @@ namespace YooAsset.Editor
 
             ArchiveFileBuildParameters buildParameters = new ArchiveFileBuildParameters();
             buildParameters.BuildOutputRoot = BundleBuilderHelper.GetDefaultBuildOutputRoot();
-            buildParameters.BundledFileRoot = BundleBuilderHelper.GetStreamingAssetsRoot();
+            buildParameters.BundledFileRoot = BundleBuilderHelper.GetOfflinePackageRoot();
             buildParameters.BuildPipeline = PipelineName.ToString();
             buildParameters.BuildBundleType = (int)EBundleType.ArchiveBundle;
             buildParameters.BuildTarget = BuildTarget;
